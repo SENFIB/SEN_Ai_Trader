@@ -44,7 +44,7 @@ jobs:
           channel: stable
       - name: Create platform folders
         shell: bash
-        run: flutter create --platforms=windows --org com.sen --project-name sen_ai_trader .
+        run: flutter create --platforms=windows,android --org com.sen --project-name sen_ai_trader .
       - name: Make icon
         shell: bash
         run: |
